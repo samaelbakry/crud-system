@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>perfume</title>
+    <!-- // body font // -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- // logo font // -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+    <!-- // titles font // -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <!-- //font awsome cdn // -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- // bootstrap file // -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- // main stylesheet // -->
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Elegent</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+            </ul>
+        </nav>
+        <section class="hero" id="home">
+            <div class="hero-img">
+                <img src="./imgs/Chanel_Bleu_EDP__from_style_com-removebg-preview.png" alt="Bleu de Chanel">
+            </div>
+            <div class="hero-text">
+                <h1 class="display-3">Breathe in Beauty, Exhale Confidence</h1>
+                <p class="fs-4">Discover premium fragrances that express your true <span>elegance</span>.</p>
+            </div>
+        </section>
+        <a href="" class="btn">Shop Now</a>
+    </header>
+    <section class="py-5 mt-3 section">
+        <form>
+            <div class="container rounded-2 shadow-lg ">
+                <div class="container py-3">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input type="text" 
+                                    class="form-control border-2 border-bottom border-secondary rounded-4"
+                                    id="productName" placeholder="productname">
+                                <p id="prodMsg" class="alert alert-danger my-1 py-1 d-none">Product name must contain
+                                    only letters and numbers (no spaces or symbols)</p>
+                                <label for="productname" class="text-white">
+                                    <i class="fa-solid fa-tags"></i>
+                                    Product Name
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input type="number" 
+                                    class="form-control border-2 border-bottom border-secondary rounded-4"
+                                    id="productPrice" placeholder="productprice">
+                                <p id="pricMsg" class="alert alert-danger my-1 py-1 d-none">product price must contain
+                                    only 4-8 digits (no spaces or symbols)</p>
+                                <label for="productprice" class="text-white">
+                                    <i class="fa-solid fa-dollar-sign"></i>
+                                    Product Price
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input type="text" list="data" 
+                                    class="form-control border-2 border-bottom border-secondary rounded-4 "
+                                    id="productCategory" placeholder="productcategory">
+                                <p id="catMsg" class="alert alert-danger my-1 py-1 d-none">Unavailable</p>
+                                <datalist id="data">
+                                    <option>Men</option>
+                                    <option>women</option>
+                                    <option>casual</option>
+                                </datalist>
+                                <label for="productcategory" class="text-white">
+                                    <i class="fa-solid fa-list"></i>
+                                    product Category
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input type="file" 
+                                    class="form-control border-2 border-bottom border-secondary rounded-4"
+                                    id="productImage" placeholder="productImage">
+                                <p id="picMsg" class="alert alert-danger my-1 py-1 d-none">Attach only jpg or png </p>
+                                <label for="productImage" class="py-2 text-white">
+                                    <i class="fa-solid fa-image"></i>
+                                    product Image
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="form-floating mb-3">
+                                <input type="text" class="form-control border-2 border-bottom border-secondary rounded-4"
+                                    id="productDescription" 
+                                    placeholder="productdescription">
+
+                                <p id="descMsg" class="alert alert-danger my-1 py-1 d-none">Description must be at least
+                                    100 characters long</p>
+                                <label for="productDescription" class="text-white">
+                                    <i class="fa-solid fa-keyboard"></i>
+                                    product Description
+                                </label>
+                            </div>
+                            <div class="d-flex justify-content-between py-3">
+                                <button class="btn btn-primary" type="button" id="add" >
+                                    <i class="fa-solid fa-plus"></i>
+                                    Add Product
+                                </button>
+                                <button class="btn btn-warning d-none" type="button" id="update">
+                                    <i class="fa-solid fa-pen-nib"></i>
+                                    Update Product</button>
+                                <input type="text" 
+                                    class="form-control border-2 border-bottom border-secondary-subtle rounded-2  w-50"
+                                    id="productSearch" placeholder="Search by Name...">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+            <div class="container my-4" id="products">
+            <div class="title d-flex justify-content-between py-3">
+               <h2><i class="fa-solid fa-grip"></i> Products</h2>
+                <span class="badge text-bg-primary my-3 p-2" id="count"></span>
+            </div>
+            <div class="row gy-4"id="products-row" >
+                <!-- this content below display dynamically by maping -->
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <script src="./JS/main.js"></script>
+</body>
+
+</html>
